@@ -1,0 +1,1 @@
+{"scripts":{"test":"vitest run","dev":"vite --host 0.0.0.0","build":"vite build","start":"vite --host 0.0.0.0"},"dependencies":{"@vitejs/plugin-react":"latest","vite":"latest","vitest":"latest"},"devDependencies":{},"type":"module"}
